@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Basic Layout of a Website</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+        }
+        header, footer {
+            background-color: #151313;
+            color: white;
+            text-align: center;
+            padding: 10px;
+        }
+        nav {
+            background-color: #534d4d;
+            padding: 10px;
+            text-align: center;
+        }
+        nav a {
+            margin: 0 15px;
+            text-decoration: none;
+            color: #fbf6f6;
+        }
+        .container {
+            display: flex;
+            margin: 20px;
+        }
+        .left, .right {
+            flex: 1;
+            padding: 10px;
+        }
+        .left {
+            background-color: #b15656;
+        }
+        .right {
+            background-color: #b15656;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Dashboard</h1>
+    </header>
+
+    <nav>
+        <a href="a1question10.html">Home</a>
+        <a href="studentdetails.html">Student</a>
+        <a href="course.html">Course</a>
+    </nav>
+
+    <div class="container">
+        <div class="left">
+            <h2>Menu</h2>
+            <p>Welcome to Dashboard of SY-BCA</p>
+        </div>
+        <div class="right">
+            <h2>What you will know?</h2>
+            <p>In this website you can find your details as well as courses</p>
+        </div>
+    </div>
+
+    <footer>
+        <p>Contact us for more information</p>
+    </footer>
+</body>
+</html>
